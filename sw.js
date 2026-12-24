@@ -1,6 +1,6 @@
 /* Keeps a copy of the game on the device, so it opens without a signal.
    Always asks the network first: a new version shows up on the next launch. */
-const NAME = 'quackpot-3.1.1-dffd6e6c';
+const NAME = 'quackpot-3.2.0-56537cb1';
 const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 const PATIENCE = 3500; // ms to wait for a slow network before using the saved copy
 
